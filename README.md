@@ -1,1 +1,2 @@
-https://pranjal-portfolio-zeta.vercel.app
+https://pranjxl.vercel.app
+https://www.pranjxl.in
